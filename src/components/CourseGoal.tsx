@@ -1,4 +1,4 @@
-import { type PropsWithChildren, type ReactNode } from "react";
+import { type PropsWithChildren } from "react";
 
 // type CourseGoalProps = { title: string; children: ReactNode; };
 
@@ -10,7 +10,7 @@ type CourseGoalProps = PropsWithChildren<{
 
 
 export default function CourseGoal({id, title, children, onDelete}: CourseGoalProps) {
-    
+
     return (
         <article>
             <div>
